@@ -9,7 +9,7 @@ if (notaFinal >= 9) {
     console.log('Quadro de Honra', + notaFinal)
     console.log('Parabens, fez mais que sua obrigação!')
 }else if (notaFinal >= 7) {
-    console.log('Quase quase, passou raspando em', + notaFinal)
+    console.log('Quase quase, passou raspando em, aprovado!', + notaFinal)
 }else {
     console.log('Reprovado, estude mais, sua nota foi', + notaFinal)
 }
